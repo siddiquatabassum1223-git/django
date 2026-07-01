@@ -1,0 +1,11 @@
+{% extends "employees/base.html" %}
+
+{% block title %}Home | Company Employee Portal{% endblock %}
+
+{% block content %}
+    <section class="hero">
+        <h2>{{ company_name }}</h2>
+        <p>{{ welcome_message }}</p>
+        <p>Use the navigation links above to learn more about us or get in touch.</p>
+    </section>
+{% endblock %}
